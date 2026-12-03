@@ -1,0 +1,11 @@
+config JOMO_BT_ID_ADDR_OVERRIDE
+    bool "Set the Bluetooth identity address at boot"
+    depends on BT
+    help
+      A new address makes hosts treat the keyboard as a new device and drop
+      whatever they cached for the old one.
+
+config JOMO_BT_ID_ADDR
+    string "Static random identity address"
+    depends on JOMO_BT_ID_ADDR_OVERRIDE
+    default "D2:6E:60:D0:F5:21"
