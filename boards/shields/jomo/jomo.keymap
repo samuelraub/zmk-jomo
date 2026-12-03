@@ -14,6 +14,7 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 #include <dt-bindings/zmk/bt.h>
+#include <dt-bindings/zmk/outputs.h>
 
 / {
     behaviors {
@@ -248,8 +249,8 @@
         system_layer { // Layer 6, Backspace + Esc held together
             bindings = <
                 &bootloader      &none           &none          &none           &none        &none        &none          &none           &none           &bootloader
-                &soft_off        &none           &none          &none           &none        &none        &none          &none           &none           &bt BT_CLR_ALL
-                &sys_reset       &none           &none          &none           &none        &none        &none          &none           &none           &sys_reset
+                &soft_off        &out OUT_BLE    &none          &none           &none        &none        &none          &none           &none           &bt BT_CLR_ALL
+                &sys_reset       &out OUT_USB    &none          &none           &none        &none        &none          &none           &none           &sys_reset
                                                  &none          &none           &none        &none        &none          &none
             >;
         };

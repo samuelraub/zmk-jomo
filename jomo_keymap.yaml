@@ -117,8 +117,8 @@ layers:
     - ''
   system:
   - [Boot, '', '', '', '', '', '', '', '', Boot]
-  - [Soft off, '', '', '', '', '', '', '', '', BT clear]
-  - [Reset, '', '', '', '', '', '', '', '', Reset]
+  - [Soft off, OUT BLE, '', '', '', '', '', '', '', BT clear]
+  - [Reset, OUT USB, '', '', '', '', '', '', '', Reset]
   - - {type: held}
     - ''
     - ''
