@@ -72,8 +72,10 @@ The repo is both the ZMK config (`config/`) and a Zephyr module
   (Backspace + Esc held). Each of those two thumbs is `&trans` on the other's
   layer: ZMK resolves the second thumb on the layer the first one activated, so
   a thumb that isn't transparent there never turns its own layer on.
-- Bootloader, reset and soft off act on the half whose key is pressed, so the
-  system layer carries boot and reset on both halves' outer corners.
+- Bootloader and reset act on the half whose key is pressed, so the system
+  layer carries them on both halves' outer corners. Soft off is global: it
+  turns off both halves, and each half wakes only from its own top outer key
+  (the row + column wired as its wakeup source).
 - The layer-tap's own thumb on each layer is left as `&none` (shown as "held"
   in the diagram).
 - The `&tmux`/`&tmux_prefix` macros (summoning keys, see `CONTEXT.md`) send
